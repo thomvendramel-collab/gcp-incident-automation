@@ -1,0 +1,5 @@
+google-cloud-compute==1.14.0
+google-cloud-monitoring==2.15.1
+google-cloud-logging==3.8.0
+functions-framework==3.4.0
+
